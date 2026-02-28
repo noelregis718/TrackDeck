@@ -1,12 +1,47 @@
-# React + Vite
+# TrackDeck - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the frontend portion of the **TrackDeck** application. It provides the user interface for tracking and managing online product purchases, reviews, and refunds.
 
-Currently, two official plugins are available:
+## 🚀 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 19** 
+- **Vite** (Build Tool)
+- **Redux Toolkit** (State Management)
+- **Material UI (MUI)** (Component Library & Styling)
+- **Framer Motion** (Page Transitions & Animations)
+- **React Hook Form** (Robust Form Handling)
+- **Axios** (API Requests)
+- **React Router v7** (Application Routing)
 
-## Expanding the ESLint configuration
+## ⚙️ Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+Make sure you have Node.js installed on your machine.
+Ensure the backend server is running parallelly to provide necessary data and authentication endpoints.
+
+### Installation
+
+1. Install all dependencies:
+```bash
+npm install
+```
+
+2. Run the development server:
+```bash
+npm run dev
+```
+
+3. Build for production:
+```bash
+npm run build
+```
+
+4. Preview the production build:
+```bash
+npm run preview
+```
+
+## 📁 Directory Context
+This directory primarily focuses on the user interface, state management, and interaction with the backend API. It communicates with the backend server which handles data persistence, authentication, image uploads, and email notifications. To learn more about the backend, check the `backend/` folder in the project root.
+
+For full application context, view the README mapping the entire project from the root folder.
